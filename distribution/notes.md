@@ -1,22 +1,21 @@
-# Magic The Sortering 1.0.4
+# Magic The Sortering 1.1.0
 
-Actualización de Web y Companion Android. Conserva el protocolo de sincronización v1, los datos y las preferencias existentes.
+Esta versión incorpora Mercado y actualiza el Almacenaje en Web y Companion Android.
 
-## Imagen de Inicio
+## Mercado
 
-- La imagen personalizada vuelve a conservarse al navegar y recargar la aplicación.
-- Se mantiene como preferencia local del navegador o dispositivo, junto con la opción de restaurar la predeterminada.
-- Se conservan el tema y los límites de formato, tamaño y dimensiones de la imagen.
+- Consulta el patrimonio, su distribución y las copias que siguen sin valoración. El valor estimado usa el precio medio de Cardmarket, la media de 30 días o la tendencia del acabado correspondiente.
+- Prepara cartas para venta desde Web y devuelve copias a su almacén con una propuesta de destino. Registra el importe real de cada venta y consulta después el historial de operaciones.
+- Companion permite editar el precio deseado y preparar confirmaciones de venta sin conexión. Muestra las solicitudes pendientes hasta que Web las confirme y conserva los conflictos para revisión.
+- Exporta las copias en venta como CSV, TXT o texto para el portapapeles, con la selección, las columnas y la agrupación configuradas.
 
-## Dossiers e importación
+## Almacenaje
 
-- Las casillas mantienen un máximo de dos impresiones diferentes y cuatro copias de cada impresión. Las excepciones de cantidad ilimitada de la colección no amplían estos límites físicos.
-- La importación de inventario y la restauración de backups comprueban estos límites antes de sustituir datos. Un archivo con casillas excedidas se rechaza con un mensaje explícito, conservando los datos actuales.
-- No se mueven ni eliminan automáticamente copias existentes. Las cajas y otras ubicaciones conservan sus reglas anteriores.
+- Filtra por nombre, varios idiomas, varias rarezas y acabado.
+- Explora las ubicaciones agrupadas por tipo. Puedes ordenarlas por nombre, fecha de creación o edición, número de copias y valor estimado. Las fechas antiguas sin registro aparecen como desconocidas.
 
-## Instalación y actualización
+## Actualización
 
-- Disponibles: instalador y portable Windows x64, Linux x64/ARM64 y APK Android, con manifiesto y hashes SHA-256.
-- Guarda un backup antes de actualizar Web y conserva las rutas de datos, configuración y certificados. En Docker, conserva el volumen de datos.
-- Instala la APK oficial sobre la anterior para conservar la colección, mazos y operaciones pendientes. No desinstales ni borres almacenamiento para actualizar.
-- Consulta el README para instalación, configuración inicial y problemas habituales.
+- Hay un instalador y un paquete portable para Windows x64, paquetes para Linux x64 y ARM64 y una APK oficial para Android.
+- Web aplica la migración de fechas de Almacenaje al arrancar. Guarda una copia de seguridad y conserva el directorio de datos o el volumen que utiliza tu instalación.
+- Instala la APK oficial sobre Companion para conservar la colección, las preferencias y las operaciones pendientes. Esta versión usa el código de actualización 10100.
