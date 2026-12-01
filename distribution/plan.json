@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "distributionVersion": "1.1.0",
+  "distributionVersion": "1.1.1",
   "web": {
-    "version": "1.1.0",
-    "commit": "2fe9259a5c425de18ef3608026de1e8e8bd7a045"
+    "version": "1.1.1",
+    "commit": "9a2db1f5c5ecd0297f2d82b4d9d45f85a60802f7"
   },
   "companion": {
-    "version": "1.1.0",
-    "commit": "a3c5fd198e3a646b31e5a74ae61a5568fa2df403",
-    "androidVersionCode": 10100
+    "version": "1.1.1",
+    "commit": "7cfc2e966af1b6ac0a68924b5a583a3337b162aa",
+    "androidVersionCode": 10101
   },
   "sharedUI": {
-    "commit": "c41d6a9c9cf45df8c89a8bffdf0189bbefb71c7e"
+    "commit": "c6452dcecbcd06774d0967a1ba0f6270805b433f"
   },
   "protocol": {
     "minimum": 1,
