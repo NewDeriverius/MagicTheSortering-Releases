@@ -7,7 +7,7 @@
   },
   "companion": {
     "version": "1.1.1",
-    "commit": "9c86891fd9f833a87890bc5ca08ac5c36a46f297",
+    "commit": "fa8b589241c4b98b97d4f911bf2214230c756bbd",
     "androidVersionCode": 10101
   },
   "sharedUI": {

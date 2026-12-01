@@ -10,8 +10,9 @@
 
 ## Escaneo
 
+- Companion puede recuperar el borde físico de la carta al comprobar la foto si la previsualización se ajustó a una línea interior. Así se conservan mejor los datos impresos junto al borde.
 - Web evita releer una carta girada si el nombre impreso ya confirma cuál es la orientación. Cuando quedan varias impresiones posibles, puedes revisarlas antes de incorporar la carta.
-- Si el código inferior queda fuera del contorno pero aparece en la foto recibida, Web puede recuperar esa franja del JPEG para leerla.
+- Si la impresión queda sin identificar y su código inferior aparece en la foto recibida, Web puede examinar esa franja del JPEG para completar la lectura.
 
 ## Instalación y actualización
 
