@@ -3,11 +3,11 @@
   "distributionVersion": "1.1.1",
   "web": {
     "version": "1.1.1",
-    "commit": "a70dbb0f6c7854a63d42053811e7911f0ee9a118"
+    "commit": "9a2db1f5c5ecd0297f2d82b4d9d45f85a60802f7"
   },
   "companion": {
     "version": "1.1.1",
-    "commit": "fa8b589241c4b98b97d4f911bf2214230c756bbd",
+    "commit": "7cfc2e966af1b6ac0a68924b5a583a3337b162aa",
     "androidVersionCode": 10101
   },
   "sharedUI": {
